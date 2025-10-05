@@ -1,0 +1,11 @@
+{
+  "name": "amr-sim",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "box2d",
+    "nlohmann-json",
+    "eigen3",
+    "crow",
+    "catch2"
+  ]
+}

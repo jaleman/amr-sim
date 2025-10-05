@@ -1,0 +1,63 @@
+# Build directories
+build/
+dist/
+out/
+
+# IDE and editor files
+.vscode/settings.json
+.vscode/launch.json
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Compiled object files
+*.o
+*.obj
+*.elf
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python virtual environments (if any)
+venv/
+env/
+.env
+
+# vcpkg installed packages (these get rebuilt)
+vcpkg_installed/
+
+# Emscripten cache
+.emscripten_cache/
+.emscripten_ports/
+
+# CMake generated files (keep presets)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Ninja build files
+.ninja_deps
+.ninja_log
